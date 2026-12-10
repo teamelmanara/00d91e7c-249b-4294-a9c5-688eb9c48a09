@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ai-learning-lab-arabic.lovable.app)",
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\mdsip\\\\OneDrive\\\\Desktop\\\\مشروع اخير\\\\ai-learning-lab-arabic\" -Force)"
+    ]
+  }
+}
